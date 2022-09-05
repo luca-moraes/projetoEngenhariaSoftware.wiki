@@ -5,7 +5,9 @@
 ## Breve contextualização histórica
 > Por que o nome Ágora ?
 
-Pois bem, a Ágora era o local em que os cidadão se reuniam para as experiências da vida pública, um dos componentes da Ágora consistia nas feiras abertas em que o comércio era livre e pujante, nelas os cidadão podiam encontrar de tudo e negociar com os vendedores.
+  Pois bem, a Ágora era o local em que os cidadão se reuniam para as experiências da vida pública, um dos componentes da Ágora consistia nas feiras abertas em que o comércio era livre e pujante, nelas os cidadão podiam encontrar de tudo e negociar com os vendedores.
 
 ### Visão geral da ideia do projeto
-> Portanto, trazendo de volta esse espírito de comércio que agora deve ser digitalizado e produzido como software, nossa iniciativa visa atingir especificamente o mercado de itens históricos, para que qualquer pessoa, em qualquer lugar do mundo, possa comprar uma antiguidade com a certeza da qualidade, pois em nossa plataforma será oferecido o serviço aberto e livre de avaliação de especialistas, no qual o cliente é livre para escolher com mais certeza se vale a pena ou não comprar as raridades que poderão ser vendidas na plataforma.
+> Qual é a ideia do projeto e seu diferencial ?
+
+  Almejamos trazer de volta esse espírito de comércio que agora deve ser digitalizado e produzido como software, nossa iniciativa visa atingir especificamente o mercado de itens históricos, para que qualquer pessoa, em qualquer lugar do mundo, possa comprar uma antiguidade com a certeza da qualidade, pois em nossa plataforma será oferecido como diferencial o serviço aberto e livre de avaliação de especialistas, a plataforma conectará as duas parte, assim o cliente é livre para escolher com mais certeza se vale a pena ou não comprar as raridades que poderão ser vendidas na plataforma.
