@@ -4,4 +4,4 @@ Membros do projeto:
 
 * Karen Natally de Moraes - RA: 22.121.086-7
 
-* Vitor Augusto dos Santos - RA: 22.220.007-4
+* Vitor Augusto dos Santos - RA: 22.220.005-7
