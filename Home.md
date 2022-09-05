@@ -4,7 +4,6 @@
 
 ## Breve contextualização histórica
 > Por que o nome Ágora ?
-***
 
 Pois bem, a Ágora era o local em que os cidadão se reuniam para as experiências da vida pública, um dos componentes da Ágora consistia nas feiras abertas em que o comércio era livre e pujante, nelas os cidadão podiam encontrar de tudo e negociar com os vendedores.
 
