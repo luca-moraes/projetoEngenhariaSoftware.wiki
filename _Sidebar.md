@@ -1,10 +1,13 @@
 ### Projeto Ágora
 
-* [Home](https://github.com/luca-moraes/projetoCabele/wiki)
-
 ***
 
+* [Home](https://github.com/luca-moraes/projetoCabele/wiki)
+
+
 ### Diagramas
+
+***
 
 * [Diagrama de cadastro](https://github.com/luca-moraes/projetoCabele/wiki/Diagramas-de-cadastro)
 
@@ -13,5 +16,3 @@
 * [Diagrama de compra](https://github.com/luca-moraes/projetoCabele/wiki/Diagrama-de-compra)
 
 * [Diagrama de reembolso](https://github.com/luca-moraes/projetoCabele/wiki/Diagrama-de-reembolso)
-
-***
