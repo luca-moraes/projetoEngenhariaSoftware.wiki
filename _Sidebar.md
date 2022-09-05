@@ -1,11 +1,9 @@
-## Projeto Ágora
-***
+## **Projeto Ágora**
 
 * [Home](https://github.com/luca-moraes/projetoCabele/wiki)
 
 
-##  Diagramas
-***
+##  **Diagramas**
 
 * [Diagrama de cadastro](https://github.com/luca-moraes/projetoCabele/wiki/Diagramas-de-cadastro)
 
