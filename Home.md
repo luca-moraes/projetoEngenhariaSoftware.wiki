@@ -3,7 +3,9 @@
 ![Mercado de Ágora na Grécia Antiga](https://rothbardbrasil.com/wp-content/uploads/2021/01/ancient-greece-people-food.jpg)
 
 ## Breve contextualização histórica
-> Por que o nome Ágora ? \n
+> Por que o nome Ágora ?
+***
+
 Pois bem, a Ágora era o local em que os cidadão se reuniam para as experiências da vida pública, um dos componentes da Ágora consistia nas feiras abertas em que o comércio era livre e pujante, nelas os cidadão podiam encontrar de tudo e negociar com os vendedores.
 
 ### Visão geral da ideia do projeto
