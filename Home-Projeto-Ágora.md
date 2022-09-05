@@ -1,4 +1,4 @@
-> # Bem vindo a iniciativa que visa resgatar a antiga essência das Ágoras na civilização grega
+> # Seja bem vindo a iniciativa que visa resgatar a antiga essência das Ágoras na civilização grega
 
 ![Mercado de Ágora na Grécia Antiga](https://rothbardbrasil.com/wp-content/uploads/2021/01/ancient-greece-people-food.jpg)
 
