@@ -9,3 +9,5 @@
 ### Recuperar senha
 
 ![Recuperar senha](https://github.com/luca-moraes/projetoCabele/blob/main/Images/Diagrams/ProtRecuperarSenha.PNG)
+
+Desenvolvido por Vitor Augusto dos Santos - RA: 22.220.005-7
