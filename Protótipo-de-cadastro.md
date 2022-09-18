@@ -10,4 +10,4 @@
 
 ![Recuperar senha](https://github.com/luca-moraes/projetoCabele/blob/main/Images/Diagrams/ProtRecuperarSenha.PNG)
 
-Desenvolvido por Vitor Augusto dos Santos
+Desenvolvido por Vitor Augusto Lemes Pinheiro dos Santos
