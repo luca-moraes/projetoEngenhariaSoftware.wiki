@@ -15,6 +15,6 @@
 
 ##  **Protótipos**
 
-* [Protótipo de cadastro]
+* [Protótipo de cadastro](https://github.com/luca-moraes/projetoCabele/wiki/Protótipo-de-cadastro)
 
-* [Protótipo de reembolso]
+* [Protótipo de reembolso](https://github.com/luca-moraes/projetoCabele/wiki/Protótipo-de-Reembolso)
