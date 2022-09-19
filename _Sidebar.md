@@ -23,6 +23,6 @@
    - **_Karen-chan prototypes_**
      - [Protótipo de Login](https://github.com/luca-moraes/projetoCabele/wiki/Prot%C3%B3tipo-de-Login) 
 
-     - [Protótipo de Login](https://github.com/luca-moraes/projetoCabele/wiki/Prot%C3%B3tipo-de-Login) 
+     - [Protótipo de Ofertas](https://github.com/luca-moraes/projetoCabele/wiki/Prot%C3%B3tipo-da-tela-de-ofertas) 
 
-     - [Protótipo de Login](https://github.com/luca-moraes/projetoCabele/wiki/Prot%C3%B3tipo-de-Login) 
+     - [Protótipo da Compra](https://github.com/luca-moraes/projetoCabele/wiki/Prot%C3%B3tipo-da-tela-de-Compra) 
