@@ -5,3 +5,5 @@
 ### Visualização de detalhes do item
 
 ![Tela de detalhes](https://github.com/luca-moraes/projetoCabele/blob/main/Images/Diagrams/processoCompraPt3.png)
+
+![Tela detalhes outro item](https://github.com/luca-moraes/projetoCabele/blob/main/Images/Diagrams/processoCompraPt4.png)
