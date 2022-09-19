@@ -16,6 +16,7 @@
 
 ### 1. Mobile prototypes
    - **_Lucas-sama prototypes_**
+     - [Protótipo de Anuncios](https://github.com/luca-moraes/projetoCabele/wiki/Prot%C3%B3tipo-da-tela-de-Postagem-de-produto)
 
    - **_Victor-kun prototypes_**
      - [Protótipo de cadastro](https://github.com/luca-moraes/projetoCabele/wiki/Protótipo-de-cadastro)
