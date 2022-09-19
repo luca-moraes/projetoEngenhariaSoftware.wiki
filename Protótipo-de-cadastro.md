@@ -1,4 +1,5 @@
 ### Cadastro de usuário
+<sub>Desenvolvido por Vitor Augusto Lemes Pinheiro dos Santos</sub>
 
 ![Cadastro de usuário](https://github.com/luca-moraes/projetoCabele/blob/main/Images/Diagrams/ProtCadastroUsuario.PNG)
 
@@ -10,4 +11,4 @@
 
 ![Recuperar senha](https://github.com/luca-moraes/projetoCabele/blob/main/Images/Diagrams/ProtRecuperarSenha.PNG)
 
-Desenvolvido por Vitor Augusto Lemes Pinheiro dos Santos
+<sup>Desenvolvido por Vitor Augusto Lemes Pinheiro dos Santos</sup>
