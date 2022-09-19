@@ -2,7 +2,7 @@
 
 ![Tela de ofertas](https://github.com/luca-moraes/projetoCabele/blob/main/Images/Diagrams/processoCompraPt2.png)
 
-### Visualização de detalhes do item
+### Visualização de detalhes do produto de cada oferta
 
 ![Tela de detalhes](https://github.com/luca-moraes/projetoCabele/blob/main/Images/Diagrams/processoCompraPt3.png)
 
