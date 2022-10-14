@@ -29,3 +29,7 @@
      - [Protótipo de Ofertas](https://github.com/luca-moraes/projetoCabele/wiki/Prot%C3%B3tipo-da-tela-de-ofertas) 
 
      - [Protótipo da Compra](https://github.com/luca-moraes/projetoCabele/wiki/Prot%C3%B3tipo-da-tela-de-Compra) 
+
+
+##  **Casos de uso**
+
