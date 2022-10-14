@@ -37,7 +37,7 @@
 
 * [Ator Vendedor](https://github.com/luca-moraes/projetoCabele/wiki/Casos-de-uso-do-ator-vendedor)
 
-* [Ator Especialista](https://github.com/luca-moraes/projetoCabele/wiki/Diagrama-de-compra)
+* [Ator Especialista](https://github.com/luca-moraes/projetoCabele/wiki/Casos-de-uso-do-ator-especialista)
 
 
 
