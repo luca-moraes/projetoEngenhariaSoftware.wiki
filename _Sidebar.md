@@ -33,7 +33,7 @@
 
 ##  **Casos de uso**
 
-* [Ator Comprador](https://github.com/luca-moraes/projetoCabele/wiki/Diagramas-de-cadastro)
+* [Ator Comprador](https://github.com/luca-moraes/projetoCabele/wiki/Casos-de-uso-do-ator-comprador)
 
 * [Ator Vendedor](https://github.com/luca-moraes/projetoCabele/wiki/Diagrama-de-ofertas)
 
