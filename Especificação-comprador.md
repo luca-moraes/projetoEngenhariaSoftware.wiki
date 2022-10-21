@@ -1,4 +1,4 @@
-### Especificacao do Comprador
+### Especificação do Comprador
 <sup>Desenvolvido por Lucas Moraes</sup>
 
 
