@@ -41,5 +41,9 @@
 
 ## **Especificação dos Casos de Uso**
 
-*[Especificação Comprador](https://github.com/luca-moraes/projetoCabele/wiki/especificacao-comprador)
+* [Especificação Comprador](https://github.com/luca-moraes/projetoCabele/wiki/especificacao-comprador)
+
+* [Especificação Vendedor](https://github.com/luca-moraes/projetoCabele/wiki/especificacao-vendedor)
+
+* [Especificação Especialista](https://github.com/luca-moraes/projetoCabele/wiki/especificacao-especialista)
 
