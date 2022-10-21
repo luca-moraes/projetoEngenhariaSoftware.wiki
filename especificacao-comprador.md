@@ -1,4 +1,4 @@
-### Especificação do Comprador
+### Especificação dos Casos de Uso: Comprador
 <sup>Desenvolvido por Lucas Moraes</sup>
 
 
