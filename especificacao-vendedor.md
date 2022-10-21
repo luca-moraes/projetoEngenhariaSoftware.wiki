@@ -1,4 +1,4 @@
-### Especificação do Vendedor
+### Especificação dos Casos de Uso: Vendedor
 <sup>Desenvolvido por Karen Moraes</sup>
 
 
