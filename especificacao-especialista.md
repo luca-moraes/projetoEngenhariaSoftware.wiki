@@ -10,7 +10,7 @@
 
 ![Especificação Especialista](https://github.com/luca-moraes/projetoCabele/blob/main/Images/Especificacoes/Especialista/CSU09.PNG)
 
-> * ### Especificação e fluxo CSU010: Retirada de saldo
+> * ### Especificação e fluxo CSU010: Retirar saldo
 
 ![Especificação Especialista](https://github.com/luca-moraes/projetoCabele/blob/main/Images/Especificacoes/Especialista/CSU010.PNG)
 
