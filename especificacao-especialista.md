@@ -1,4 +1,4 @@
-### Especificação do Especialista
+### Especificação dos Casos de Uso: Especialista
 <sup>Desenvolvido por Vitor Augusto</sup>
 
 
