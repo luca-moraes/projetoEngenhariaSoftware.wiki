@@ -39,7 +39,7 @@
 
 * [Ator Especialista](https://github.com/luca-moraes/projetoCabele/wiki/Casos-de-uso-do-ator-especialista)
 
-## **Especificação dos Casos de Uso**
+## **Especificações dos Casos de Uso**
 
 * [Especificação Comprador](https://github.com/luca-moraes/projetoCabele/wiki/especificacao-comprador)
 
