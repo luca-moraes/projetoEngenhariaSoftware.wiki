@@ -2,26 +2,8 @@
 <sup>Desenvolvido por Vitor Augusto</sup>
 
 
-* ### Especificação e fluxo CSU08: Aceitar proposta
-	| Identificação | CSU08         |
-	| ------------- | ------------- |
-	| Nome          | Aceitar proposta  |
-	| Sumário       | O especialista recebe uma proposta para avaliar algum produto, podendo aceitar ou não. |  
-	| Complexidade  | Média	  |
-	| Prioridade	| Alta		|
-	| Regras de negócio	|	-	|
-	| Pré-condição		| Um produto estar na etapa de avaliação. |
-	| Pós-condição		| Nenhuma pós-condição	|
-	| Pontos de inclusão	|	-	|
-	| Pontos de extensão	|	-	|
-	
-	| Ator Especialista | Sistema 	| 
-	|---------------|---------------|
-	| 1 - Após visualizar na plataforma alguma avaliação que lhe interessa, o especialista aceita uma proposta de avaliação | |
-	| | 2 - Envia uma notificação ao vendedor e ao cliente (caso o produto ja tenha sido comprado) informando que o produto entrou em processo de avaliação. |
-
-* ### Especificação e fluxo CSU09: Avaliar produto
-	| Identificação | CSU09         |
+* ### Especificação e fluxo CSU10: Avaliar produto
+	| Identificação | CSU10         |
 	| ------------- | ------------- |
 	| Nome          | Avaliar produto  |
 	| Sumário       | O especialista realiza uma avaliação para validar as especificações técnicas do produto. Depois de concluir, envia de volta o produto e responde a avaliação na plataforma |  
@@ -44,8 +26,27 @@
 	| 6 - Recebe notificação da plataforma informando que recebeu a remuneração pela avaliação | |
 	| 7 - Retorna produto ao solicitante | |
 
-* ### Especificação e fluxo CSU010: Retirar saldo
-	| Identificação | CSU10         |
+
+* ### Especificação e fluxo CSU09: Aceitar proposta
+	| Identificação | CSU09       |
+	| ------------- | ------------- |
+	| Nome          | Aceitar proposta  |
+	| Sumário       | O especialista recebe uma proposta para avaliar algum produto, podendo aceitar ou não. |  
+	| Complexidade  | Média	  |
+	| Prioridade	| Alta		|
+	| Regras de negócio	|	-	|
+	| Pré-condição		| Um produto estar na etapa de avaliação. |
+	| Pós-condição		| Nenhuma pós-condição	|
+	| Pontos de inclusão	|	-	|
+	| Pontos de extensão	|	-	|
+	
+	| Ator Especialista | Sistema 	| 
+	|---------------|---------------|
+	| 1 - Após visualizar na plataforma alguma avaliação que lhe interessa, o especialista aceita uma proposta de avaliação | |
+	| | 2 - Envia uma notificação ao vendedor e ao cliente (caso o produto ja tenha sido comprado) informando que o produto entrou em processo de avaliação. |
+
+* ### Especificação e fluxo CSU011: Retirar saldo
+	| Identificação | CSU11         |
 	| ------------- | ------------- |
 	| Nome          | Retirar saldo  |
 	| Sumário       | Após o término de uma avaliação, quando for confirmado o retorno da peça para o comprador, a plataforma libera o valor pago pela avaliação e o especialista pode solicitar a retirada do valor para sua conta pessoal. |  
