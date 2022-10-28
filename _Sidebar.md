@@ -21,9 +21,9 @@
      - [Protótipo do Especialista](https://github.com/luca-moraes/projetoCabele/wiki/Protótipo-do-Especialista)
 
    - **_Victor-kun prototypes_**
-     - [Protótipo de cadastro](https://github.com/luca-moraes/projetoCabele/wiki/Protótipo-de-cadastro)
+     - [Protótipo de Cadastro](https://github.com/luca-moraes/projetoCabele/wiki/Protótipo-de-cadastro)
 
-     - [Protótipo de reembolso](https://github.com/luca-moraes/projetoCabele/wiki/Protótipo-de-Reembolso)
+     - [Protótipo de Reembolso](https://github.com/luca-moraes/projetoCabele/wiki/Protótipo-de-Reembolso)
 
    - **_Karen-chan prototypes_**
      - [Protótipo de Login](https://github.com/luca-moraes/projetoCabele/wiki/Prot%C3%B3tipo-de-Login) 
