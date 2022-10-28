@@ -2,6 +2,28 @@
 <sup>Desenvolvido por Lucas Moraes</sup>
 
 
+* ### Especificação e fluxo CSU03: Realizar reembolso
+	| Identificação | CSU03   	|
+	| ------------- | ------------- | 
+	| Nome          | Realizar reembolso  |
+	| Sumário       | O comprador no caso de um cancelamento da compra ou deseje devolver o produto por algum motivo, solicita um reembolso, a empresa avalia o pedido em até 2 úteis, caso o pedido seja aceito, o produto é devolvido para o vendedor, o comprador recebe o estorno do valor em até 5 dias úteis. |  
+	| Complexidade  | Alta  |
+	| Prioridade	| Alta		|
+	| Regras de negócio	| RN01	|
+	| Pré-condição		| Ele precisa ter realizado um pagamento comprovado |
+	| Pós-condição		| Nenhuma pós-condição|
+	| Pontos de inclusão	|	-	|
+	| Pontos de extensão	|	-	|
+
+	| Ator Comprador | Sistema 	| 
+	|---------------|---------------|
+	| 1 - Entrando na plataforma, ele realiza uma solicitação de reembolso. | |
+	| 						 | 2 - O sistema recebe a solicitação.	 |
+	|  | 3 - Após avaliação do reembolso, o sistema envia uma notificação ao cliente e ao vendedor informando a resposta da solicitação. 					     	 |
+	|  | 4 - O sistema processa a transação de reembolso. |
+	| 5 -  Recebe retorno sobre a solicitação. |  |				     
+	| 6 - Caso retorno seja positivo, recebe reembolso do valor do produto comprado. |  |
+
 * ### Especificação e fluxo CSU01: Comprar item
 	| Identificação | CSU01         |
 	| ------------- | ------------- |
@@ -49,28 +71,6 @@
 	| 1 - O comprador consulta na plataforma seu histórico de compras | 					     	 |
 	| 						 | 2 - Consulta no banco de dados todas as compras realizadas pelo cliente	 |
 	| 3 - O comprador visualiza as compras realizadas (realizadas, reembolsadas, canceladas). | 	
-
-* ### Especificação e fluxo CSU03: Realizar reembolso
-	| Identificação | CSU03   	|
-	| ------------- | ------------- | 
-	| Nome          | Realizar reembolso  |
-	| Sumário       | O comprador no caso de um cancelamento da compra ou deseje devolver o produto por algum motivo, solicita um reembolso, a empresa avalia o pedido em até 2 úteis, caso o pedido seja aceito, o produto é devolvido para o vendedor, o comprador recebe o estorno do valor em até 5 dias úteis. |  
-	| Complexidade  | Alta  |
-	| Prioridade	| Alta		|
-	| Regras de negócio	| RN01	|
-	| Pré-condição		| Ele precisa ter realizado um pagamento comprovado |
-	| Pós-condição		| Nenhuma pós-condição|
-	| Pontos de inclusão	|	-	|
-	| Pontos de extensão	|	-	|
-
-	| Ator Comprador | Sistema 	| 
-	|---------------|---------------|
-	| 1 - Entrando na plataforma, ele realiza uma solicitação de reembolso. | |
-	| 						 | 2 - O sistema recebe a solicitação.	 |
-	|  | 3 - Após avaliação do reembolso, o sistema envia uma notificação ao cliente e ao vendedor informando a resposta da solicitação. 					     	 |
-	|  | 4 - O sistema processa a transação de reembolso. |
-	| 5 -  Recebe retorno sobre a solicitação. |  |				     
-	| 6 - Caso retorno seja positivo, recebe reembolso do valor do produto comprado. |  |
 
 * ### Regras de negocio
 	|Regras de negócio | Especificação  |
