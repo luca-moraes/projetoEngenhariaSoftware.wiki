@@ -18,7 +18,7 @@
    - **_Lucas-sama prototypes_**
      - [Protótipo de Anuncios](https://github.com/luca-moraes/projetoCabele/wiki/Prot%C3%B3tipo-da-tela-de-Postagem-de-produto)
      
-     - [Protótipo do Especialista](https://github.com/luca-moraes/projetoCabele/wiki/Prot-do-Especialista)
+     - [Protótipo do Especialista](https://github.com/luca-moraes/projetoCabele/wiki/Protótipo-do-Especialista)
 
    - **_Victor-kun prototypes_**
      - [Protótipo de cadastro](https://github.com/luca-moraes/projetoCabele/wiki/Protótipo-de-cadastro)
