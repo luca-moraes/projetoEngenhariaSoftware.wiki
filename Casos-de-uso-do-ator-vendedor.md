@@ -1,1 +1,1 @@
-![Ator Vendedor](https://github.com/luca-moraes/projetoCabele/blob/main/Images/UseCases/atorVendedor.png)
+![Ator Vendedor](https://github.com/luca-moraes/projetoCabele/blob/main/Images/VendedorUseCases.PNG)
