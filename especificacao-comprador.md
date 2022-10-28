@@ -73,6 +73,9 @@
 	| 6 - Caso retorno seja positivo, recebe reembolso do valor do produto comprado. |  |
 
 * ### Regras de negocio
-
+	|Regras de negócio | Especificação  |
+	| ------------- | ------------- |
+	|RN01 | O prazo é de 7 dias uteis  |
+	|RNO02 | A avaliação deve ser feita no prazo de 3 dias uteis | 	
 
 <sub>Desenvolvido por Lucas Moraes</sub>
