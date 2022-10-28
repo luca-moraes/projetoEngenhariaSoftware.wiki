@@ -3,8 +3,6 @@
 
 
 * ### Especificação e fluxo CSU01: Comprar item
-	| Especificação CSU01: Comprar item |
-	|---------------|---------------|
 	| Identificação | CSU01         |
 	| ------------- | ------------- |
 	| Nome          | Comprar item  |
