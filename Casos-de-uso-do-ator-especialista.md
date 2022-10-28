@@ -1,1 +1,1 @@
-![Ator Especialista](https://github.com/luca-moraes/projetoCabele/blob/main/Images/UseCases/atorEspecialista.png)
+![Ator Especialista](https://github.com/luca-moraes/projetoCabele/blob/main/Images/EspecialistaUseCases.PNG)
