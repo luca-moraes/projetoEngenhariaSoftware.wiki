@@ -2,6 +2,27 @@
 <sup>Desenvolvido por Karen Moraes</sup>
 
 
+* ### Especificação e fluxo CSU07: Visualizar todas as vendas
+	| Identificação | CSU07       |
+	| ------------- | ------------- |
+	| Nome          | Visualizar todas as vendas  |
+	| Sumário       | O vendedor pode acessar uma aba onde existe a relação de todos os produtos anunciados (vendidos, em processo de venda, cancelados, anunciados, reembolsados), caso queira ver mais detalhes sobre um item específico basta clicar no produto. |  
+	| Complexidade  | Baixa	  |
+	| Prioridade	| Média	  |
+	| Regras de negócio	|	-	|
+	| Pré-condição		| Anunciar algum produto |
+	| Pós-condição		| Nenhuma pós-condição	|
+	| Pontos de inclusão	|	-	|
+	| Pontos de extensão	|	-	|
+	
+	| Ator Vendedor | Sistema 	| 
+	|---------------|---------------|
+	| 1 - O vendedor consulta em seu perfil todas as vendas realizadas | |
+	|  | 2 - Sistema retorna lista de ofertas relacionadas a vendedor. |
+	| 3 - Visualiza todas as vendas retornadas pelo sistema e clica em um produto para ver mais detalhes. | |
+	| | 4- Sistema retorna detalhes da oferta.|
+	| 5 - Visualiza detalhes sobre o produto tais como se ainda está ativa, valor, descrição, se possui avaliação e localização atual. | |
+
 * ### Especificação e fluxo CSU04: Postar oferta
 	| Identificação | CSU04         |
 	| ------------- | ------------- |
@@ -65,31 +86,12 @@
 	| | 4 - Processa solicitação de transferencia, e caso o valor seja menor ou igual ao valor disponível para saque, libera a transação |
 	| 5 - Recebe valor solicitado na conta informada | |
 
-* ### Especificação e fluxo CSU07: Visualizar todas as vendas
-	| Identificação | CSU07       |
-	| ------------- | ------------- |
-	| Nome          | Visualizar todas as vendas  |
-	| Sumário       | O vendedor pode acessar uma aba onde existe a relação de todos os produtos anunciados (vendidos, em processo de venda, cancelados, anunciados, reembolsados), caso queira ver mais detalhes sobre um item específico basta clicar no produto. |  
-	| Complexidade  | Baixa	  |
-	| Prioridade	| Média	  |
-	| Regras de negócio	|	-	|
-	| Pré-condição		| Anunciar algum produto |
-	| Pós-condição		| Nenhuma pós-condição	|
-	| Pontos de inclusão	|	-	|
-	| Pontos de extensão	|	-	|
-	
-	| Ator Vendedor | Sistema 	| 
-	|---------------|---------------|
-	| 1 - O vendedor consulta em seu perfil todas as vendas realizadas | |
-	|  | 2 - Sistema retorna lista de ofertas relacionadas a vendedor. |
-	| 3 - Visualiza todas as vendas retornadas pelo sistema e clica em um produto para ver mais detalhes. | |
-	| | 4- Sistema retorna detalhes da oferta.|
-	| 5 - Visualiza detalhes sobre o produto tais como se ainda está ativa, valor, descrição, se possui avaliação e localização atual. | |
+* ### Especificação e fluxo CSU08: Enviar Produto
 
 * ### Regras de negocio
-	|Regras de negócio | Especificacao  |
+	|Regras de negócio | Especificação  |
 	| ------------- | ------------- |
 	|RNO01 | O prazo é de 7 dias uteis  |
-	|RNO02 | A avaliacao deve ser feita no prazo de 3 dias uteis | 	
+	|RNO02 | A avaliação deve ser feita no prazo de 3 dias uteis | 	
 
 <sub>Desenvolvido por Karen Moraes</sub>
