@@ -67,7 +67,6 @@
 	| 6 - Recebe valor solicitado | |
 
 * ### Regras de negocio
-REGRAS DE NEGOCIO:
 	|Regras de negócio | Especificacao  |
 	| ------------- | ------------- |
 	|RN01 | O prazo é de 7 dias uteis  |
