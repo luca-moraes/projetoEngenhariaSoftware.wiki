@@ -89,7 +89,7 @@
 * ### Regras de negocio
 	|Regras de negócio | Especificacao  |
 	| ------------- | ------------- |
-	|RN01 | O prazo é de 7 dias uteis  |
+	|RNO01 | O prazo é de 7 dias uteis  |
 	|RNO02 | A avaliacao deve ser feita no prazo de 3 dias uteis | 	
 
 <sub>Desenvolvido por Karen Moraes</sub>
