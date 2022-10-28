@@ -7,10 +7,10 @@
   | Identificação | CSU01         |
   | ------------- | ------------- |
   | Nome          | Comprar item  |
-  | Sumário       | O comprador busca um produto, caso a descrição não seja suficiente, ele pode fazer uma 
-                    pergunta para o vendedor, pode solicitar um avaliador para o produto, caso deseje 
-                    continuar, preenche informações de endereço e de pagamento, após confirmar a compra, o 
-                    produto será enviado até o comprador|
+  | Sumário       | O comprador busca um produto, caso a descrição não seja suficiente, ele pode fazer uma |
+  |               | pergunta para o vendedor, pode solicitar um avaliador para o produto, caso deseje      |
+  |               | continuar, preenche informações de endereço e de pagamento, após confirmar a compra, o |
+  |               | produto será enviado até o comprador                                                   |
 
 
 
