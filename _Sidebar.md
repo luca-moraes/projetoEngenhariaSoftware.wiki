@@ -15,17 +15,17 @@
 ##  **Protótipos**
 
 ### 1. Mobile Prototypes
-   - **_Lucas-sama prototypes_**
+   - **_Lucas prototypes_**
      - [Protótipo de Anuncios](https://github.com/luca-moraes/projetoCabele/wiki/Prot%C3%B3tipo-da-tela-de-Postagem-de-produto)
      
      - [Protótipo do Especialista](https://github.com/luca-moraes/projetoCabele/wiki/Protótipo-do-Especialista)
 
-   - **_Victor-kun prototypes_**
+   - **_Victor prototypes_**
      - [Protótipo de Cadastro](https://github.com/luca-moraes/projetoCabele/wiki/Protótipo-de-cadastro)
 
      - [Protótipo de Reembolso](https://github.com/luca-moraes/projetoCabele/wiki/Protótipo-de-Reembolso)
 
-   - **_Karen-chan prototypes_**
+   - **_Karen prototypes_**
      - [Protótipo de Login](https://github.com/luca-moraes/projetoCabele/wiki/Prot%C3%B3tipo-de-Login) 
 
      - [Protótipo de Ofertas](https://github.com/luca-moraes/projetoCabele/wiki/Prot%C3%B3tipo-da-tela-de-ofertas) 
