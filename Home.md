@@ -19,8 +19,8 @@ abc
 </ol>
 
 <table>
-<tr><td>1</td></tr>
-<tr><td>2</td></tr>
-<tr><td>3</td></tr>
+<tr><td>1</td><td>2</td><td>3</td></tr>
+<tr><td>a</td></tr>
+<tr><td>x</td></tr>
 
 </table>
