@@ -12,6 +12,6 @@
 
   Almejamos trazer de volta esse espírito de comércio que agora deve ser digitalizado e produzido como software, nossa iniciativa visa atingir especificamente o mercado de itens históricos, para que qualquer pessoa, em qualquer lugar do mundo, possa comprar uma antiguidade com a certeza da qualidade, pois em nossa plataforma será oferecido como diferencial o serviço aberto e livre de avaliação de especialistas, a plataforma conectará todas as parte envolvidas, assim o cliente é livre para escolher com mais certeza se vale a pena ou não comprar as raridades que poderão ser vendidas na plataforma.
 
-<lo>
+<ol>
 abc
-</lo>
+</ol>
