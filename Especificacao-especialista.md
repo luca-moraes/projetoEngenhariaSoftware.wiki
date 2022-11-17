@@ -6,7 +6,7 @@
 	| Identificação | CSU10         |
 	| ------------- | ------------- |
 	| Nome          | Avaliar produto  |
-	| Sumário       | O especialista realiza uma avaliação para validar as especificações técnicas do produto. Depois de concluir, envia de volta o produto e responde a avaliação na plataforma |  
+	| Sumário       |O especialista realiza uma avaliação para validar as especificações técnicas do produto. Depois de concluir, a plataforma libera o pagamento para especialista |  
 	| Complexidade  | Alta          |
 	| Prioridade	| Alta		|
 	| Regras de negócio	| RN02	|
@@ -18,13 +18,12 @@
 
 	| Ator Especialista | Sistema 	| 
 	|---------------|---------------|
-	| 1 - Recebe a entrega do produto | |
-	| 2 - Avalia tecnicamente o produto | |
-	| 3 - Na plataforma, descreve a avaliação do produto dentro da solicitação de avaliação | |
-	| | 4 - Adiciona a avaliação realizada ao anúncio do produto |
-	| | 5 - Libera o pagamento pela avaliação ao especialista |
-	| 6 - Recebe notificação da plataforma informando que recebeu a remuneração pela avaliação | |
-	| 7 - Retorna produto ao solicitante | |
+	|| 1 – Mostra os produtos com pedido de avaliação |
+	| 2 - Seleciona o produto a ser avaliado | |
+	| 3 - Descreve tecnicamente o produto  | |
+	| 4 – Adiciona a qualificação | |
+	| | 5 – Libera o pagamento pela avaliação do especialista |
+	| 6 - Recebe a remuneração pela avaliação | |
 
 
 * ### Especificação e fluxo CSU09: Aceitar proposta
