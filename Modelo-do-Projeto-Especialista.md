@@ -2,4 +2,4 @@
 <sup>Desenvolvido por Vitor Augusto</sup>
 
 
-* ### Sequência do Caso de Uso: Avaliar produto
+* ### Sequências do Casos de Uso: Avaliar produto
