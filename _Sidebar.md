@@ -49,3 +49,13 @@
 
 * [Especificação Especialista](https://github.com/luca-moraes/projetoCabele/wiki/especificacao-especialista)
 
+## **Modelo de projeto: sequência dos Casos de Uso**
+
+* [Modelo Comprador](https://github.com/luca-moraes/projetoCabele/wiki/modelo-comprador)
+
+* [Modelo Vendedor](https://github.com/luca-moraes/projetoCabele/wiki/modelo-vendedor)
+
+* [Modelo Especialista](https://github.com/luca-moraes/projetoCabele/wiki/modelo-especialista)
+
+
+
